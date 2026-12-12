@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261212-024614-6B43-MinimumGraphOrderForAllIndependentSetPermutations",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $m$, determine the least nonnegative integer $M$ such that for every permutation $\\pi$ of $[m]=\\{1,\\ldots,m\\}$ there is a finite simple graph $G$ with at most $M$ vertices and independence number $\\alpha(G)=m$ for which\n$$i_{\\pi(1)}(G)\\le \\cdots \\le i_{\\pi(m)}(G).$$\nHere $i_k(G)$ counts the independent vertex sets of size $k$. Prove that $M=m^m$ is the least such bound.",
+          "title": "Minimum graph order for realizing every independent set permutation",
+          "value": "This result gives the exact universal vertex bound for realizing independent set permutations by finite simple graphs when ties are allowed."
+        },
+        "zh": {
+          "statement": "对每个正整数 $m$，求最小的非负整数 $M$，使得对 $[m]=\\{1,\\ldots,m\\}$ 的每个排列 $\\pi$，都存在一个至多有 $M$ 个顶点、独立数为 $\\alpha(G)=m$ 的有限简单图 $G$，满足\n$$i_{\\pi(1)}(G)\\le \\cdots \\le i_{\\pi(m)}(G).$$\n这里 $i_k(G)$ 表示图中大小为 $k$ 的独立顶点集的个数。证明最小上界为 $M=m^m$。",
+          "title": "实现所有独立集排列的最小顶点数上界",
+          "value": "这一结果确定了允许并列时，用有限简单图实现所有独立集排列所需的最小通用顶点数上界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Yousef Alavi",
+          "Paresh J. Malde",
+          "Allen J. Schwenk",
+          "Paul Erdős"
+        ],
+        "locator": "Problem One in the paper by Alavi, Malde, Schwenk and Erdős, as restated in Problem One dot Two on page two of the second author manuscript version by Ball and coauthors.",
+        "path": "README.md",
+        "prior_credit": "Alavi, Malde, Schwenk and Erdős posed the original question. Taylor Ball, David Galvin, Catherine Hyry and Kyle Weingartner proved the exact minimum for weak sorting in Theorem One dot Three.",
+        "revision": "4bd3e6a4a41d6d512d1bfecf741f9370bc1e0127",
+        "sha256": "47814a4e39a3019f80e792ff88a333be047f5821afdeeb0bc2f081ef556f693d"
+      },
+      "state": "preparing",
+      "target_digest": "1f4b0bf88ee0e29a60ccbd3c82e29e3a2532e25abd8f0e4c63e7b6c5454dc5c3"
+    }
+  }
 }
